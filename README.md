@@ -6,13 +6,13 @@
   </p>
 
   <p>
-    <a href="https://www.linkedin.com/in/LINKEDIN_KULLANICI_ADIN/">
+    <a href="https://www.linkedin.com/in/ahmet-bugra-baydur">
       <img src="https://img.shields.io/badge/LinkedIn-0F172A?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
-    <a href="https://www.credly.com/users/CREDLY_KULLANICI_ADIN">
+    <a href="https://www.credly.com/users/ahmet-bugra-baydur">
       <img src="https://img.shields.io/badge/Credly_Credentials-0F172A?style=flat-square&logo=credly&logoColor=white" alt="Credly" />
     </a>
-    <a href="mailto:EPOSTA_ADRESIN">
+    <a href="mailto:abugrabaydur@gmail.com">
       <img src="https://img.shields.io/badge/Email-0F172A?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
     </a>
   </p>
@@ -58,6 +58,5 @@
 ### GitHub Overview
 
 <div align="left">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=ahmetbugrabaydur&show_icons=true&theme=transparent&title_color=58A6FF&icon_color=58A6FF&text_color=8B949E&border_color=30363D&hide_border=false" alt="GitHub Stats" />
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmetbugrabaydur&layout=compact&theme=transparent&title_color=58A6FF&text_color=8B949E&border_color=30363D&hide_border=false" alt="Top Languages" />
+  <img height="150" src="https://streak-stats.demolab.com?user=ahmetbugrabaydur&theme=transparent&border=30363D&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=8B949E" alt="GitHub Streak" />
 </div>
